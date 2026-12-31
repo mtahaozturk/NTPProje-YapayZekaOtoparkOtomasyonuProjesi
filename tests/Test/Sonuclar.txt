@@ -1,0 +1,22 @@
+01   OK   engel
+02   OK   engel
+03   OK   db.Oku().Single().TL == 80
+04   OK   db.Oku().First().Hesap(t.AddHours(4)) == 0
+05   OK   new Motosiklet(70).Ucret(TimeSpan.FromMinutes(60)) == 35
+06   OK   new Minibus(70).Ucret(TimeSpan.FromMinutes(61)) == 280
+07   OK   liste.Count(k => k.Çıkış == null) == 23
+08   OK   model.Bul(t.AddHours(4)) > model.Bul(t.AddHours(-6))
+09   OK   Otopark.Plaka("23-abc 123") == "23ABC123"
+10   OK   hatali
+11   OK   new Tahmin([], DateTime.Today).Bul(t) == null
+12   OK   liste.GroupBy(x => x.Yer).All(g => g.OrderBy(x => x.Giriş).Zip(g.OrderBy(x => x.Giriş).Skip(1), (a, b) => a.Çıkış <= b.Giriş).All(x => x))
+13   OK   tekrar
+14   OK   db.Uyeler().Count == 0
+15   OK   yeniden.Oku().Single().Yer == "B02"
+16   OK   durum.YerelYanit("En yoğun saat?").Contains("13:00")
+17   OK   durum.YerelYanit("Bu hafta gelir ne kadar?").Contains("300 TL")
+18   OK   durum.YerelYanit("Kaç boş yer var?").Contains("37 yer")
+19   OK   (await ai.Yorumla(durum, "23 ABC 123")).StartsWith("Soru gönderilmedi") && mock.Istek == 0
+20   OK   (await ai.Yorumla(durum, "Gelir?")).Contains("Örnek yanıt") && mock.Istek == 1
+21   OK   (await ai.Yorumla(durum, "Gelir?")).Contains("Yerel analiz") && mock.Istek == 2
+21 test geçti.
