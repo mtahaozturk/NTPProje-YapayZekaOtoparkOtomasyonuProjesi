@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ApplicationIcon>../Arayuz/ParkVision.ico</ApplicationIcon>
+    <Product>ParkVision</Product>
+    <Version>2.0.0</Version>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DefineConstants>$(DefineConstants);DX</DefineConstants>
+    <AssemblyName>ParkVisionDX</AssemblyName>
+    <RootNamespace>ParkVisionUI</RootNamespace>
+    <DXVersion Condition="'$(DXVersion)'==''">24.1.5</DXVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/Core.csproj"/>
+    <ProjectReference Include="../Arayuz/Arayuz.csproj"/>
+    <Compile Include="../App/*.cs" Link="%(Filename)%(Extension)" />
+    <PackageReference Include="DevExpress.Win.Grid" Version="[$(DXVersion)]" />
+    <PackageReference Include="DevExpress.Win.Charts" Version="[$(DXVersion)]" />
+  </ItemGroup>
+</Project>
