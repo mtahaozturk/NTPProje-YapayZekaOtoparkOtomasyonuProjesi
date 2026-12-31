@@ -1,0 +1,37 @@
+# Visual Studio ve .NET
+.vs/
+.vscode/
+.idea/
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pubxml*
+*.DotSettings.user
+*.pdb
+*.cache
+*.log
+packages/
+publish/
+artifacts/
+
+# Yerel ayarlar, kimlik bilgileri ve çalışma verileri
+.env
+.env.*
+*.secrets.json
+secrets.json
+[Nn]u[Gg]et.[Cc]onfig
+*.pfx
+*.key
+*.pem
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.bak
+*.tmp
+Thumbs.db
+.DS_Store
